@@ -1,0 +1,6 @@
+[
+  { "name": "1-survey.jpg", "query": "?shot=survey&seed=1" },
+  { "name": "2-scan.jpg", "query": "?shot=scan&seed=1" },
+  { "name": "3-frontier.jpg", "query": "?shot=frontier&seed=1" },
+  { "name": "4-homecoming.jpg", "query": "?shot=results&seed=1" }
+]
