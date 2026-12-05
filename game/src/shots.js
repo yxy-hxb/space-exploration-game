@@ -57,7 +57,7 @@ export function stageShot(name, world) {
   flyTo(world, { x: 1690, y: 80 });
   flyTo(world, { x: 1720, y: 760 });
   visitSite(world, 'hush', { partial: name === 'frontier' });
-  if (name === 'frontier') return { screen: 'play', overview: false, zoom: 0.75 };
+  if (name === 'frontier') return { screen: 'play', overview: false, zoom: 0.62 };
   flyTo(world, { x: 1725, y: 760 });
   flyTo(world, { x: 1700, y: 550 });
   world.select('lantern');

@@ -187,7 +187,7 @@ export function drawOverlay(c, s, ui) {
     label(c, won ? 'TRANSMISSION RECEIVED / EXPEDITION COMPLETE' : 'FLIGHT RECORDER / EXPEDITION ENDED', 640, 166, 12, won ? C.mint : C.danger, 'mono', 'center');
     label(c, won ? 'A little less unknown.' : 'The Reach remembers.', 640, 225, 44, C.text, 'serif', 'center');
     label(c, s.endReason, 640, 260, 13, C.muted, 'mono', 'center');
-    const metrics = [[`${s.charted}/6`, 'WORLDS CHARTED'], [String(s.data), 'SURVEY DATA'], [String(s.ore), 'ORE RECOVERED'], [clock(s.elapsed), 'FLIGHT TIME']];
+    const metrics = [[`${s.charted}/5`, 'WORLDS CHARTED'], [String(s.data), 'SURVEY DATA'], [String(s.ore), 'ORE RECOVERED'], [clock(s.elapsed), 'FLIGHT TIME']];
     metrics.forEach(([v, name], i) => {
       label(c, v, 378 + i * 175, 332, 34, i ? C.text : C.mint, 'mono', 'center');
       label(c, name, 378 + i * 175, 358, 10, C.muted, 'mono', 'center');
